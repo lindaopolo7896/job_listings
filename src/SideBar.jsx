@@ -85,20 +85,20 @@ function SideBar({ onClick, onSelect, onReset, active }) {
           <div className="checkContainer">
             <input
               type="checkbox"
-              name="Html"
+              name="HTML"
               id=""
               onClick={onSelect}
-              checked={active === "Html"}
+              checked={active === "HTML"}
             />
             Html
           </div>
           <div className="checkContainer">
             <input
               type="checkbox"
-              name="Css"
+              name="CSS"
               id=""
               onClick={onSelect}
-              checked={active === "Css"}
+              checked={active === "CSS"}
             />
             Css
           </div>
