@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "League Spartan", sans-serif;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 20px;
+  background-color: hsl(180, 52%, 96%);
+}
+
+.background {
+  height: 150px;
+  background-image: url("../public/images/bg-header-desktop.svg");
+  background-size: cover;
+  width: 100%;
+  background-color: hsl(180, 29%, 50%);
+  margin-bottom: 20px;
+}
+
+.jobCard,
+.companyDets,
+.company,
+.technologies,
+.setters,
+.checkContainer {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.timings {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.jobCard {
+  width: 50%;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0 2px 6px hsl(180, 29%, 50%);
+  cursor: pointer;
+  transition: all 0.5s ease-in;
+  border-radius: 5px;
+  justify-content: space-between;
+}
+
+.jobCard:hover {
+  transform: scale(1.1);
+}
+
+.logo {
+  width: 20%;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.name,
+.technologies p {
+  color: hsl(180, 29%, 50%);
+}
+
+.technologies {
+  flex-wrap: wrap;
+}
+
+.technologies p {
+  background-color: hsl(180, 52%, 96%);
+  padding: 3px 6px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.new,
+.featured {
+  color: white;
+  padding: 5px 8px;
+  border-radius: 15px;
+  font-size: 12px;
+}
+
+.new {
+  background-color: hsl(180, 29%, 50%);
+}
+.featured {
+  background-color: black;
+}
+
+.timings p,
+.dot {
+  color: hsl(180, 8%, 52%);
+}
+
+.line {
+  display: none;
+}
+
+.filter {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  justify-content: center;
+  gap: 10px;
+  width: 20%;
+  font-size: 20px;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.sideBar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 320px;
+  background-color: white;
+  z-index: 1000;
+  margin-bottom: 0;
+  bottom: auto;
+  left: auto;
+  padding: 10px 20px;
+}
+
+.setters {
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.close {
+  font-size: 35px;
+  cursor: pointer;
+}
+
+.sideBar h1 {
+  margin-bottom: 10px;
+}
+
+.sideBar .role,
+.sideBar .level,
+.sideBar .languages {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 16px;
+  margin-top: 3rem;
+}
+
+.linear {
+  margin-top: 2rem;
+}
+
+.reset {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  color: hsl(180, 8%, 52%);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.reset:hover {
+  text-decoration: underline;
+  color: hsl(180, 29%, 50%);
+}
+
+@media screen and (max-width: 1024px) {
+  .jobCard {
+    width: 85%;
+  }
+}
+
+@media screen and (max-width: 680px) {
+  .background {
+    background-image: url("../public/images/bg-header-mobile.svg");
+  }
+  .jobCard,
+  .companyDets {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .jobCard {
+    margin-top: 20px;
+  }
+
+  .logo {
+    margin-top: -40px;
+    width: 30%;
+  }
+
+  .line {
+    height: 1px;
+    background-color: hsl(180, 8%, 52%);
+    display: flex;
+    width: 100%;
+  }
+
+  .jobCard:hover {
+    transform: scale(1);
+  }
+
+  .filter {
+    width: 50%;
+  }
+}
